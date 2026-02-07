@@ -9,3 +9,13 @@
 ### Backend
 
 - [路由设计](https://github.com/EOR-Team/ufc-2026/wiki/%E8%A7%84%E8%8C%83-%E5%90%8E%E7%AB%AF%E8%B7%AF%E7%94%B1%E8%AE%BE%E8%AE%A1)
+
+## Designing Ideas
+
+### aunnno
+
+*empty here...*
+
+### n1ghts4kura
+
+- [地图设计](https://github.com/EOR-Team/ufc-2026/wiki/%E8%AE%BE%E8%AE%A1-%E5%9C%B0%E5%9B%BE%E3%81%AE%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
