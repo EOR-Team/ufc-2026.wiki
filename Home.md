@@ -8,7 +8,7 @@
 
 ### Backend
 
-- [后端所有的设计都在这里面](https://github.com/EOR-Team/ufc-2026/wiki/%E8%A7%84%E8%8C%83-%E5%90%8E%E7%AB%AF%E8%AE%BE%E8%AE%A1)
+- [后端大部分设计都在这里面](https://github.com/EOR-Team/ufc-2026/wiki/%E8%A7%84%E8%8C%83-%E5%90%8E%E7%AB%AF%E8%AE%BE%E8%AE%A1)
 
 ## Designing Ideas
 
